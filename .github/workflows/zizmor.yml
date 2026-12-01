@@ -44,7 +44,7 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: pipx run zizmor==1.25.2 --format sarif .github/ > zizmor.sarif
+        run: pipx run zizmor==1.33.1 --format sarif .github/ > zizmor.sarif
 
       - name: Upload zizmor findings to code scanning
         if: always()
