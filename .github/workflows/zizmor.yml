@@ -16,7 +16,7 @@ on:
   # Weekly, so advisories published against pinned actions still reach code
   # scanning when no file under .github/ has changed.
   schedule:
-    - cron: '0 6 * * 1'
+    - cron: '17 6 * * 1'
 
 permissions: {}
 
