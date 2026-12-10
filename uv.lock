@@ -2845,7 +2845,7 @@ wheels = [
 
 [[package]]
 name = "nmdc-schema"
-version = "11.26.0"
+version = "11.27.0"
 source = { editable = "." }
 default-groups = ["deps", "dev"]
 dependencies = [
