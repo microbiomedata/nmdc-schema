@@ -3623,21 +3623,13 @@ enums:
         text: aviti
         description: A benchtop short-read DNA sequencer manufactured by Element Biosciences,
           which sequences by avidity.
-        notes:
-        - OBI, the source of the other sequencer meanings in this enumeration, has
-          no term for this instrument, so this value has no meaning.
         aliases:
         - AVITI
         - Element AVITI
-        close_mappings:
-        - EFO:0920008
       dnbseq_g400:
         text: dnbseq_g400
         description: A short-read DNA sequencer manufactured by MGI Tech, which sequences
           DNA nanoballs by combinatorial probe-anchor synthesis.
-        notes:
-        - OBI, the source of the other sequencer meanings in this enumeration, has
-          no term for this instrument, so this value has no meaning.
         comments:
         - The Sequence Read Archive instrument model vocabulary lists DNBSEQ-G400
           FAST and MGISEQ-2000RS as separate values, so neither is an alias of this
@@ -3647,8 +3639,6 @@ enums:
         aliases:
         - DNBSEQ-G400
         - MGI DNBSEQ-G400
-        close_mappings:
-        - GENEPIO:0100148
   InstrumentVendorEnum:
     name: InstrumentVendorEnum
     from_schema: https://w3id.org/nmdc/nmdc
