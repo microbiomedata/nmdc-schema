@@ -13447,7 +13447,9 @@
                 "sequel",
                 "sequel_II",
                 "sequel_IIe",
-                "revio"
+                "revio",
+                "aviti",
+                "dnbseq_g400"
             ],
             "title": "InstrumentModelEnum",
             "type": "string"
@@ -13466,6 +13468,8 @@
                 "illumina",
                 "pacbio",
                 "oxford_nanopore",
+                "element_biosciences",
+                "mgi_tech",
                 "pnnl"
             ],
             "title": "InstrumentVendorEnum",

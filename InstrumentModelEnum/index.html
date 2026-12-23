@@ -971,6 +971,16 @@
 <td>None</td>
 <td></td>
 </tr>
+<tr>
+<td>aviti</td>
+<td>None</td>
+<td>A benchtop short-read DNA sequencer manufactured by Element Biosciences,...</td>
+</tr>
+<tr>
+<td>dnbseq_g400</td>
+<td>None</td>
+<td>A short-read DNA sequencer manufactured by MGI Tech, which sequences DNA...</td>
+</tr>
 </tbody>
 </table>
 <h2 id="slots">Slots</h2>
@@ -1278,6 +1288,25 @@ permissible_values:
     aliases:
     - PacBio Revio
     - Revio
+  aviti:
+    text: aviti
+    description: A benchtop short-read DNA sequencer manufactured by Element Biosciences,
+      which sequences by avidity.
+    aliases:
+    - AVITI
+    - Element AVITI
+  dnbseq_g400:
+    text: dnbseq_g400
+    description: A short-read DNA sequencer manufactured by MGI Tech, which sequences
+      DNA nanoballs by combinatorial probe-anchor synthesis.
+    comments:
+    - The Sequence Read Archive instrument model vocabulary lists DNBSEQ-G400 FAST
+      and MGISEQ-2000RS as separate values, so neither is an alias of this value.
+    see_also:
+    - https://github.com/enasequence/schema/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.common.xsd
+    aliases:
+    - DNBSEQ-G400
+    - MGI DNBSEQ-G400
 
 </code></pre>
 
