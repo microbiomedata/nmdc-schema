@@ -1371,6 +1371,27 @@ enums:
           - PacBio Revio
           - Revio
 
+      aviti:
+        description: >-
+          A benchtop short-read DNA sequencer manufactured by Element Biosciences, which sequences by avidity.
+        aliases:
+          - AVITI
+          - Element AVITI
+
+      dnbseq_g400:
+        description: >-
+          A short-read DNA sequencer manufactured by MGI Tech, which sequences DNA nanoballs by combinatorial
+          probe-anchor synthesis.
+        aliases:
+          - DNBSEQ-G400
+          - MGI DNBSEQ-G400
+        comments:
+          - >-
+            The Sequence Read Archive instrument model vocabulary lists DNBSEQ-G400 FAST and MGISEQ-2000RS as
+            separate values, so neither is an alias of this value.
+        see_also:
+          - https://github.com/enasequence/schema/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.common.xsd
+
   InstrumentVendorEnum:
     permissible_values:
       waters:
@@ -1404,6 +1425,18 @@ enums:
         aliases:
           - Oxford Nanopore Technologies
         meaning: OBI:0002755
+      element_biosciences:
+        description: A manufacturer of DNA sequencing instruments, based in San Diego, California, USA.
+        aliases:
+          - Element Biosciences
+        meaning: ror:03pa16y14
+      mgi_tech:
+        description: >-
+          A manufacturer of DNA sequencing instruments, based in Shenzhen, China, and a subsidiary of BGI Group.
+        aliases:
+          - MGI
+          - MGI Tech
+        meaning: ror:02yrqby68
       pnnl:
         aliases:
           - PNNL

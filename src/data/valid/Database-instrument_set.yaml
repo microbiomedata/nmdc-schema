@@ -8,3 +8,13 @@ instrument_set:
     name: my favorite Orbitrap
     model: exploris_480
     type: nmdc:Instrument
+  - id: nmdc:inst-12-dtTMN4
+    name: Element AVITI
+    vendor: element_biosciences
+    model: aviti
+    type: nmdc:Instrument
+  - id: nmdc:inst-12-dtTMN5
+    name: MGI DNBSEQ-G400
+    vendor: mgi_tech
+    model: dnbseq_g400
+    type: nmdc:Instrument
