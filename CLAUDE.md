@@ -66,8 +66,8 @@ When developing in this repo, if these tools are available in the active environ
 
 ```bash
 actionlint                                       # with shellcheck + pyflakes on PATH
-uvx zizmor .github/workflows/                    # default persona (what CI reports)
-uvx zizmor --persona pedantic .github/workflows/ # stricter, optional
+uvx zizmor .github/                    # default persona (what CI reports)
+uvx zizmor --persona pedantic .github/ # stricter, optional
 ```
 
 Do not install the tools just to run this, and do not treat their absence as a failure; skip the check when they are not present. `actionlint` is a Go binary (`brew install actionlint`). `zizmor` runs with no install via `uvx zizmor` or `pipx run zizmor`.
@@ -80,7 +80,7 @@ As of June 2026 the workflows pass both `actionlint` (with shellcheck + pyflakes
 
 When editing permissions, keep the established pattern: top-level `permissions: {}`, and grant the minimum at the job level with an inline comment saying why. Do not edit `pypi-publish.yaml` casually; it is the release path and only fully exercises at publish time.
 
-CI also runs zizmor in a non-blocking job that reports to code scanning (the Security tab), added in #3149. The local check is for faster, in-development feedback.
+CI also runs zizmor in a non-blocking job that reports to code scanning (the Security tab), added in #3149. It audits all of `.github/`, so `dependabot.yml` is checked too, and it also runs weekly because the known-vulnerable-actions audit depends on advisories that change without a commit here. The local check is for faster, in-development feedback.
 
 ## Python linting and tooling
 
